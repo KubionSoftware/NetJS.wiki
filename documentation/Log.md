@@ -8,6 +8,9 @@ Log class contains methods for logging to a file.
 **Functions:**
 * [write(log)](#writelog)
 
+
+<br />
+
 ## Functions
 ### write(log)
 Writes a log to the system configured log.

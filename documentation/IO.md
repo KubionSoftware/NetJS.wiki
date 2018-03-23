@@ -12,6 +12,9 @@ _IO can execute read, write and delete actions on a file._
 * [delete(file)](#deletefile)
 
 **[Examples](#examples)**
+
+<br />
+
 ## Functions
 ### write(file, content)
 Writes content into a file.
@@ -42,6 +45,7 @@ file | A filename to read from
 
 **Returns:**
 The content of the file.
+
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in the application scope._
 

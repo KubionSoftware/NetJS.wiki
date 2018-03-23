@@ -10,6 +10,9 @@ Functions class contain functions that are injected directly into the engine.
 * [import(file)](#importfile)
 * [redirect(url)](#redirecturl)
 
+
+<br />
+
 ## Functions
 ### include(file, variables)
 includetakes a file, runs the code in the file and returns the value.

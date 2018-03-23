@@ -25,6 +25,9 @@ Configuration structure:
 **[Examples](#examples)**:
 * [Query's](#querys)
 
+
+<br />
+
 ## Functions
 ### get(connectionName, table)
 SQL.get takes a connectionName and a tablename and executes a SELECT * FROM [table] query which result will be returned.
@@ -36,6 +39,7 @@ table | Tablename for SELECT statement
 
 **Returns:**
 Response from database, in json.
+
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in application scope._
 * _**Exception**: Thrown when the type of the DB result can't be identified._
@@ -61,6 +65,7 @@ info | An object with information to be updated to
 
 **Returns:**
 A boolean (always true).
+
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in application scope._
 
@@ -84,6 +89,7 @@ info | An object with information to be updated to
 
 **Returns:**
 The ID of the last inserted row.
+
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in application scope._
 
@@ -106,6 +112,7 @@ query | The query to be executed
 
 **Returns:**
 the result if the query is a SELECT statement.
+
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in application scope._
 * _**Error**: Thrown when an error has been found while executing the query._

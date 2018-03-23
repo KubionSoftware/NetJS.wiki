@@ -15,6 +15,9 @@ _This class can set, get and delete key-value pairs.
 **[Examples](#examples)**:
 * [Functions implementation](#functions-implementation)
 
+
+<br />
+
 ## Functions
 ### get(key)
 Sessions.get takes a key, gets the value linked in the session and returns the value.
@@ -25,6 +28,7 @@ key | The key to get a value from
 
 **Returns:**
 Value linked to key.
+
 **Exceptions:**
 * _**InternalError**: Thrown when no application has been found in application scope._
 

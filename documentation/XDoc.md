@@ -9,6 +9,9 @@ A Compatibility class for XDoc, to ensure possibility of usage of XDoc with NetJ
 * [include(name, parameters)](#includename-parameters)
 * [get(key, context, id)](#getkey-context-id)
 
+
+<br />
+
 ## Functions
 ### include(name, parameters)
 XDoc.include includes other XDoc templates and returns the result.
@@ -20,6 +23,7 @@ parameters | optional, 0 or more parameters to be set before executing the templ
 
 **Returns:**
 The result of executing the file.
+
 **Exceptions:**
 * _**InternalError**: Thrown when no application has been found in the application scope._
 
@@ -36,6 +40,7 @@ id | ID needed for svCache.GetSV, can be the returnvalue
 
 **Returns:**
 The result of svCache.GetSV
+
 **Exceptions:**
 * _**InternalError**: Thrown when no application has been found in application scope._
 

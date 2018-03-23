@@ -11,6 +11,9 @@ _This class can create GET, POST and custom requests._
 * [post(url, body)](#posturl-body)
 * [execute(connectionName, query)](#executeconnectionname-query)
 
+
+<br />
+
 ## Functions
 ### get(url)
 Executes a GET method and returns the response.
@@ -21,6 +24,7 @@ url | the url to fire the GET method at
 
 **Returns:**
 a string with a response.
+
 
 <br />
 
@@ -42,6 +46,7 @@ body | A body to attach to the POST method
 **Returns:**
 a string with a response.
 
+
 <br />
 
 **Example:**
@@ -61,6 +66,7 @@ query | The query to attach to the url
 
 **Returns:**
 Returns the response, as a json object if possible.
+
 **Exceptions:**
 * _**InternalError**: Thrown if application not found in application scope._
 

@@ -7,12 +7,18 @@ Functions class contain functions that are injected directly into the engine.
 * [[import(file) | Functions#importfile]]
 * [[redirect(url) | Functions#redirecturl]]
 
+
+<br />
+
 ## [[XDoc | XDoc]]
 A Compatibility class for XDoc, to ensure possibility of usage of XDoc with NetJS.
 
 **Functions**:
 * [[include(name, parameters) | XDoc#includename-parameters]]
 * [[get(key, context, id) | XDoc#getkey-context-id]]
+
+
+<br />
 
 ## [[SQL | SQL]]
 SQL class contains basic methods for communicating with SQL databases configured in the config.
@@ -23,8 +29,11 @@ SQL class contains basic methods for communicating with SQL databases configured
 * [[insert(connectionName, table, info) | SQL#insertconnectionname-table-info]]
 * [[execute(connectionName, query) | SQL#executeconnectionname-query]]
 
-**[[Examples | SQL#examples]]**:
+**Examples**:
 * [[Query's | SQL#querys]]
+
+
+<br />
 
 ## [[HTTP | HTTP]]
 HTTP class handles HTTP methods for clients.
@@ -33,6 +42,9 @@ HTTP class handles HTTP methods for clients.
 * [[get(url) | HTTP#geturl]]
 * [[post(url, body) | HTTP#posturl-body]]
 * [[execute(connectionName, query) | HTTP#executeconnectionname-query]]
+
+
+<br />
 
 ## [[IO | IO]]
 IO class contains methods for file manipulation.
@@ -43,11 +55,18 @@ IO class contains methods for file manipulation.
 * [[delete(file) | IO#deletefile]]
 
 **[[Examples | IO#examples]]**
+
+
+<br />
+
 ## [[Log | Log]]
 Log class contains methods for logging to a file.
 
 **Functions**:
 * [[write(log) | Log#writelog]]
+
+
+<br />
 
 ## [[Session | Session]]
 Sessions are implemented using ASP.NET. You can use the session to store and retrieve values.
@@ -57,6 +76,9 @@ Sessions are implemented using ASP.NET. You can use the session to store and ret
 * [[set(key, value) | Session#setkey-value]]
 * [[delete(key) | Session#deletekey]]
 
-**[[Examples | Session#examples]]**:
+**Examples**:
 * [[Functions implementation | Session#functions-implementation]]
+
+
+<br />
 
