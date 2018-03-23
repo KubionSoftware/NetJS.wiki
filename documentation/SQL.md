@@ -138,28 +138,28 @@ This example expects to have the following connection in the configuration:
 {"Data": {"type": "sql", "connectionString": "Server=example.com;Database=ExampleName;UserId=sa;Password=test"}}
 ```
 
-            We can INSERT a new user and UPDATE his values:
-            
+We can INSERT a new user and UPDATE his values:
+
 ```javascript
 var db = "ExampleName";
-            var user = {name: "Hello World!", mail: "HelloWorld@example.com"};
-            var id = SQL.insert(db, "users", user);
-            user.name = "NewExample"
-            // updating our db user based on the id of insert
-            SQL.set(db, "users", id, user);
+var user = {name: "Hello World!", mail: "HelloWorld@example.com"};
+var id = SQL.insert(db, "users", user);
+user.name = "NewExample"
+// updating our db user based on the id of insert
+SQL.set(db, "users", id, user);
 ```
 
-            Now let's check if everything went fine:
-            
+Now let's check if everything went fine:
+
 ```javascript
 console.log(SQL.get(db, "users")); //Prints all users
 ```
 
-            And to set the db back, we delete the row with a custom query:
-            
+And to set the db back, we delete the row with a custom query:
+
 ```javascript
 var query = "DELETE FROM users WHERE id = " + id.toString() + ";";
-            SQL.execute(db, query);
+SQL.execute(db, query);
 ```
 
 

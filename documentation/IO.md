@@ -85,12 +85,12 @@ IO.delete("data.json");
 
 ## Examples
 IO can read, write and delete a file:
-            
+
 ```javascript
 var file = "example.txt";
-            IO.write(file, "Hello World!");
-            console.log(IO.read(file); //prints: Hello World!
-            IO.delete(file);
+IO.write(file, "Hello World!");
+console.log(IO.read(file); //prints: Hello World!
+IO.delete(file);
 ```
 
 

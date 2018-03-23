@@ -89,11 +89,11 @@ Sessions.delete("userId");
 ## Examples
 ### Functions implementation
 Here you can see the functions of this class in action:
-            
+
 ```javascript
 Sessions.set("key", "value");
-            console.log(Sessions.get("key"); //prints: value
-            Sessions.delete("key");
+console.log(Sessions.get("key"); //prints: value
+Sessions.delete("key");
 ```
 
 

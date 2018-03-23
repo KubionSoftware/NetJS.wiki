@@ -57,7 +57,7 @@ file | The file to import
 **Example:**
 ```javascript
 import("date");
-            FormatDate(new Date());
+FormatDate(new Date());
 ```
 
 
