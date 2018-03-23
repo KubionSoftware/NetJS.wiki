@@ -9,7 +9,7 @@ _This class can create GET, POST and custom requests._
 **Functions:**
 * [get(url)](#geturl)
 * [post(url, body)](#posturl-body)
-* [execute(connectionName, query)](#executeconnectionName-query)
+* [execute(connectionName, query)](#executeconnectionname-query)
 
 ## Functions
 ### get(url)

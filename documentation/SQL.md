@@ -17,13 +17,13 @@ Configuration structure:
 
 ## Index
 **Functions:**
-* [get(connectionName, table)](#getconnectionName-table)
-* [set(connectionName, table, id, info)](#setconnectionName-table-id-info)
-* [insert(connectionName, table, info)](#insertconnectionName-table-info)
-* [execute(connectionName, query)](#executeconnectionName-query)
+* [get(connectionName, table)](#getconnectionname-table)
+* [set(connectionName, table, id, info)](#setconnectionname-table-id-info)
+* [insert(connectionName, table, info)](#insertconnectionname-table-info)
+* [execute(connectionName, query)](#executeconnectionname-query)
 
 **[Examples](#examples)**:
-* [Query's](#Query's)
+* [Query's](#querys)
 
 ## Functions
 ### get(connectionName, table)

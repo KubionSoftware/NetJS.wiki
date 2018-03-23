@@ -10,7 +10,7 @@ Please note that NetJS is still in Bèta, so unfortunataly bugs will be present 
 
 ## Index
 
-|                       [About NetJS]()                        |                     [Getting started]()                      |                      [Documentation]()                      |                  [Demo's ]()                  |
+|                       [About NetJS]()                        |                     [Getting started]()                      |               [[ Documentation \| docHome ]]                |                  [Demo's ]()                  |
 | :----------------------------------------------------------: | :----------------------------------------------------------: | :---------------------------------------------------------: | :-------------------------------------------: |
 | What is NetJS? <br />Who Are we?<br />Why are we doing this? | All you need to know<br /> starting out with NetJS <br />and making the first steps! | All the info you need <br />for building your applications! | A showcase of <br />possibilities with NetJS! |
 

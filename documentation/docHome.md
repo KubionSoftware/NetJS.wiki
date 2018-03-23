@@ -18,13 +18,13 @@ A Compatibility class for XDoc, to ensure possibility of usage of XDoc with NetJ
 SQL class contains basic methods for communicating with SQL databases configured in the config.
 
 **Functions**:
-* [[get(connectionName, table) | SQL#getconnectionName-table]]
-* [[set(connectionName, table, id, info) | SQL#setconnectionName-table-id-info]]
-* [[insert(connectionName, table, info) | SQL#insertconnectionName-table-info]]
-* [[execute(connectionName, query) | SQL#executeconnectionName-query]]
+* [[get(connectionName, table) | SQL#getconnectionname-table]]
+* [[set(connectionName, table, id, info) | SQL#setconnectionname-table-id-info]]
+* [[insert(connectionName, table, info) | SQL#insertconnectionname-table-info]]
+* [[execute(connectionName, query) | SQL#executeconnectionname-query]]
 
-**[[Examples | SQL#Examples]]**:
-* [[Query's | SQL#Query's]]
+**[[Examples | SQL#examples]]**:
+* [[Query's | SQL#querys]]
 
 ## [[HTTP | HTTP]]
 HTTP class handles HTTP methods for clients.
@@ -32,7 +32,7 @@ HTTP class handles HTTP methods for clients.
 **Functions**:
 * [[get(url) | HTTP#geturl]]
 * [[post(url, body) | HTTP#posturl-body]]
-* [[execute(connectionName, query) | HTTP#executeconnectionName-query]]
+* [[execute(connectionName, query) | HTTP#executeconnectionname-query]]
 
 ## [[IO | IO]]
 IO class contains methods for file manipulation.
@@ -42,7 +42,7 @@ IO class contains methods for file manipulation.
 * [[read(file) | IO#readfile]]
 * [[delete(file) | IO#deletefile]]
 
-**[[Examples | IO#Examples]]**
+**[[Examples | IO#examples]]**
 ## [[Log | Log]]
 Log class contains methods for logging to a file.
 
@@ -57,6 +57,6 @@ Sessions are implemented using ASP.NET. You can use the session to store and ret
 * [[set(key, value) | Session#setkey-value]]
 * [[delete(key) | Session#deletekey]]
 
-**[[Examples | Session#Examples]]**:
-* [[Functions implementation | Session#Functions-implementation]]
+**[[Examples | Session#examples]]**:
+* [[Functions implementation | Session#functions-implementation]]
 

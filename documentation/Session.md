@@ -13,7 +13,7 @@ _This class can set, get and delete key-value pairs.
 * [delete(key)](#deletekey)
 
 **[Examples](#examples)**:
-* [Functions implementation](#Functions-implementation)
+* [Functions implementation](#functions-implementation)
 
 ## Functions
 ### get(key)
