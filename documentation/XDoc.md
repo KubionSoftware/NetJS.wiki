@@ -1,10 +1,13 @@
 # XDoc
 A Compatibility class for XDoc, to ensure possibility of usage of XDoc with NetJS.
 
-<br />## Index
+
+<br />
+
+## Index
 **Functions:**
-* [include(name, parameters)](#include(name,-parameters))
-* [get(key, context, id)](#get(key,-context,-id))
+* [include(name, parameters)](#includename-parameters)
+* [get(key, context, id)](#getkey-context-id)
 
 ## Functions
 ### include(name, parameters)
@@ -19,7 +22,10 @@ parameters | optional, 0 or more parameters to be set before executing the templ
 The result of executing the file.
 **Exceptions:**
 * _**InternalError**: Thrown when no application has been found in the application scope._
-<br />### get(key, context, id)
+
+<br />
+
+### get(key, context, id)
 XDoc.get runs a svCache.GetSV with the given parameters.
 
 Variable | Description
@@ -32,4 +38,6 @@ id | ID needed for svCache.GetSV, can be the returnvalue
 The result of svCache.GetSV
 **Exceptions:**
 * _**InternalError**: Thrown when no application has been found in application scope._
+
 <br />
+

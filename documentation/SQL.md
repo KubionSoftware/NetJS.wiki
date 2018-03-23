@@ -3,18 +3,24 @@ SQL class contains basic methods for communicating with SQL databases configured
 
 _This class can make SELECT, UPDATE, INSERT and custom query's.
             Configuration is needed to make a DB connection._
-<br />## Configuration
+
+<br />
+
+## Configuration
 To enable acces to an SQL database, the connection must be defined in a file in the root of the project named 'connections.json'.
 Configuration structure:
 ```json
 {"Data": {"type": "sql", "connectionString": "Server=example.com;Database=ExampleName;UserId=sa;Password=test"}}
 ```
-<br />## Index
+
+<br />
+
+## Index
 **Functions:**
-* [get(connectionName, table)](#get(connectionName,-table))
-* [set(connectionName, table, id, info)](#set(connectionName,-table,-id,-info))
-* [insert(connectionName, table, info)](#insert(connectionName,-table,-info))
-* [execute(connectionName, query)](#execute(connectionName,-query))
+* [get(connectionName, table)](#getconnectionName-table)
+* [set(connectionName, table, id, info)](#setconnectionName-table-id-info)
+* [insert(connectionName, table, info)](#insertconnectionName-table-info)
+* [execute(connectionName, query)](#executeconnectionName-query)
 
 **[Examples](#examples)**:
 * [Query's](#Query's)
@@ -33,11 +39,17 @@ Response from database, in json.
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in application scope._
 * _**Exception**: Thrown when the type of the DB result can't be identified._
-<br />**Example:**
+
+<br />
+
+**Example:**
 ```javascript
 var results = SQL.get("NetDB", "users");
 ```
-<br />### set(connectionName, table, id, info)
+
+<br />
+
+### set(connectionName, table, id, info)
 SQL.set takes a connectionName, tablename, id and a object and executes a UPDATE statement and returns a boolean (only true).
 
 Variable | Description
@@ -51,11 +63,17 @@ info | An object with information to be updated to
 A boolean (always true).
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in application scope._
-<br />**Example:**
+
+<br />
+
+**Example:**
 ```javascript
 var results = SQL.set("NETDB", "users", 1, {name:"NetJS rules!"});
 ```
-<br />### insert(connectionName, table, info)
+
+<br />
+
+### insert(connectionName, table, info)
 SQL.insert takes a connectionName, table and a object which will be inserted into the database. The last inserted id will be returned.
 
 Variable | Description
@@ -68,11 +86,17 @@ info | An object with information to be updated to
 The ID of the last inserted row.
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in application scope._
-<br />**Example:**
+
+<br />
+
+**Example:**
 ```javascript
 var id = SQL.insert("NETDB", "users", {name:"Hello World!"});
 ```
-<br />### execute(connectionName, query)
+
+<br />
+
+### execute(connectionName, query)
 SQL.execute takes a connectionName and a query, executes the query and returns the result if the query is a SELECT statement.
 
 Variable | Description
@@ -85,11 +109,17 @@ the result if the query is a SELECT statement.
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in application scope._
 * _**Error**: Thrown when an error has been found while executing the query._
-<br />**Example:**
+
+<br />
+
+**Example:**
 ```javascript
 var id = SQL.execute("NETDB", "SELECT * FROM users;");
 ```
-<br />## Examples
+
+<br />
+
+## Examples
 ### Query's
 This example expects to have the following connection in the configuration:
 ```json
@@ -119,4 +149,6 @@ And to set the db back, we delete the row with a custom query:
 var query = "DELETE FROM users WHERE id = " + id.toString() + ";";
 SQL.execute(db, query);
 ```
+
 <br />
+
