@@ -3,11 +3,7 @@ Sessions are implemented using ASP.NET. You can use the session to store and ret
 
 _This class can set, get and delete key-value pairs.
             Unlike SessionStorage in browsers, this session allows you to store all types of variables instread of only strings._
-
-
-
-
-## Index
+<br />## Index
 **Functions:**
 * [get(key)](#get(key))
 * [set(key, value)](#set(key,-value))
@@ -15,9 +11,6 @@ _This class can set, get and delete key-value pairs.
 
 **[Examples](#examples)**:
 * [Functions implementation](#Functions-implementation)
-
-
-
 
 ## Functions
 ### get(key)
@@ -31,19 +24,11 @@ key | The key to get a value from
 Value linked to key.
 **Exceptions:**
 * _**InternalError**: Thrown when no application has been found in application scope._
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 var value = Sessions.get("userID");
 ```
-
-
-
-
-### set(key, value)
+<br />### set(key, value)
 Sessions.set takes a key and a value and sets the link in the session.
 
 Variable | Description
@@ -53,19 +38,11 @@ value | The value to link to the key
 
 **Exceptions:**
 * _**InternalError**: Thrown when no application has been found in application scope._
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 Session.set("userId", user.id);
 ```
-
-
-
-
-### delete(key)
+<br />### delete(key)
 Sessions.delete takes a key and removes it from the session.
 
 Variable | Description
@@ -74,19 +51,11 @@ key | The key to get a value from
 
 **Exceptions:**
 * _**InternalError**: Thrown when no application has been found in application scope._
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 Sessions.delete("userId");
 ```
-
-
-
-
-## Examples
+<br />## Examples
 ### Functions implementation
 Here you can see the functions of this class in action:
 
@@ -95,11 +64,4 @@ Sessions.set("key", "value");
 console.log(Sessions.get("key"); //prints: value
 Sessions.delete("key");
 ```
-
-
-
-
-
-
-
-
+<br />

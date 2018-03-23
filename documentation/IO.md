@@ -2,20 +2,13 @@
 IO class contains methods for file manipulation.
 
 _IO can execute read, write and delete actions on a file._
-
-
-
-
-## Index
+<br />## Index
 **Functions:**
 * [write(file, content)](#write(file,-content))
 * [read(file)](#read(file))
 * [delete(file)](#delete(file))
 
 **[Examples](#examples)**
-
-
-
 ## Functions
 ### write(file, content)
 Writes content into a file.
@@ -27,19 +20,11 @@ content | The content to be written
 
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in the application scope._
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 IO.write("data.json", { name: "Hello World!");
 ```
-
-
-
-
-### read(file)
+<br />### read(file)
 Reads and returns content of a file.
 
 Variable | Description
@@ -50,19 +35,11 @@ file | A filename to read from
 The content of the file.
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in the application scope._
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 var content = IO.read("data.json");
 ```
-
-
-
-
-### delete(file)
+<br />### delete(file)
 Deletes a file.
 
 Variable | Description
@@ -71,19 +48,11 @@ file | A filename to delete
 
 **Exceptions:**
 * _**InternalError**: Thrown when no application can be found in the application scope._
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 IO.delete("data.json");
 ```
-
-
-
-
-## Examples
+<br />## Examples
 IO can read, write and delete a file:
 
 ```javascript
@@ -92,11 +61,4 @@ IO.write(file, "Hello World!");
 console.log(IO.read(file); //prints: Hello World!
 IO.delete(file);
 ```
-
-
-
-
-
-
-
-
+<br />

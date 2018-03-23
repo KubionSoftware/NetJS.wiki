@@ -1,16 +1,9 @@
 # Log
 Log class contains methods for logging to a file.
 
-
-
-
-
-## Index
+<br />## Index
 **Functions:**
 * [write(log)](#write(log))
-
-
-
 
 ## Functions
 ### write(log)
@@ -22,15 +15,8 @@ log | The log that needs to be written
 
 **Exceptions:**
 * _**InternalError**: Thrown when there is no application in the application scope._
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 Log.write("Hello world!");
 ```
-
-
-
-
+<br />

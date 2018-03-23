@@ -2,18 +2,11 @@
 HTTP class handles HTTP methods for clients.
 
 _This class can create GET, POST and custom requests._
-
-
-
-
-## Index
+<br />## Index
 **Functions:**
 * [get(url)](#get(url))
 * [post(url, body)](#post(url,-body))
 * [execute(connectionName, query)](#execute(connectionName,-query))
-
-
-
 
 ## Functions
 ### get(url)
@@ -25,19 +18,11 @@ url | the url to fire the GET method at
 
 **Returns:**
 a string with a response.
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 var response = HTTP.get("https://google.com");
 ```
-
-
-
-
-### post(url, body)
+<br />### post(url, body)
 Executes a POST method and returns the response.
 
 Variable | Description
@@ -47,19 +32,11 @@ body | A body to attach to the POST method
 
 **Returns:**
 a string with a response.
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 HTTP.post("https://google.com", {name: "newUser"}.ToString());
 ```
-
-
-
-
-### execute(connectionName, query)
+<br />### execute(connectionName, query)
 Executes a GET method with a query.
 
 Variable | Description
@@ -71,15 +48,8 @@ query | The query to attach to the url
 Returns the response, as a json object if possible.
 **Exceptions:**
 * _**InternalError**: Thrown if application not found in application scope._
-
-
-
-
-**Example:**
+<br />**Example:**
 ```javascript
 HTTP.execute("google search", "q=hello+world");
 ```
-
-
-
-
+<br />
