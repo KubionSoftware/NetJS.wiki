@@ -1,84 +1,116 @@
 # Session
 Sessions are implemented using ASP.NET. You can use the session to store and retrieve values.
+_This class can set, get and remove key-value pairs._
+_Unlike SessionStorage in browsers, this session allows you to store all types of variables instread of only strings._
+<br>
 
-_This class can set, get and delete key-value pairs.
-            Unlike SessionStorage in browsers, this session allows you to store all types of variables instread of only strings._
-
-<br />
 
 ## Index
-**Functions:**
+
+**functions**:
 * [get(key)](#getkey)
-* [set(key, value)](#setkey-value)
-* [delete(key)](#deletekey)
+* [set(key,value)](#setkeyvalue)
+* [remove(key)](#removekey)
+* [clear()](#clear)
+* [getAll()](#getall)
 
-**[Examples](#examples)**:
-* [Functions implementation](#functions-implementation)
+**examples**:
+* [Functions implementation](#Functions-implementation)
+<br>
 
 
-<br />
 
 ## Functions
 ### get(key)
 Sessions.get takes a key, gets the value linked in the session and returns the value.
 
+
 Variable | Description
- ------------------------- | -------------------------
+------------------------- | ------------------------
 key | The key to get a value from
 
-**Returns:**
-Value linked to key.
-
-**Exceptions:**
 * _**InternalError**: Thrown when no application has been found in application scope._
 
-<br />
+<br>
 
 **Example:**
+
 ```javascript
 var value = Sessions.get("userID");
 ```
 
-<br />
+<br>
 
-### set(key, value)
+### set(key,value)
 Sessions.set takes a key and a value and sets the link in the session.
 
+
 Variable | Description
- ------------------------- | -------------------------
+------------------------- | ------------------------
 key | The key to set a value with
 value | The value to link to the key
 
-**Exceptions:**
 * _**InternalError**: Thrown when no application has been found in application scope._
 
-<br />
+<br>
 
 **Example:**
+
 ```javascript
 Session.set("userId", user.id);
 ```
 
-<br />
+<br>
 
-### delete(key)
-Sessions.delete takes a key and removes it from the session.
+### remove(key)
+Sessions.remove takes a key and removes it from the session.
+
 
 Variable | Description
- ------------------------- | -------------------------
+------------------------- | ------------------------
 key | The key to get a value from
 
-**Exceptions:**
 * _**InternalError**: Thrown when no application has been found in application scope._
 
-<br />
+<br>
 
 **Example:**
+
 ```javascript
-Sessions.delete("userId");
+Sessions.remove("userId");
 ```
 
-<br />
+<br>
+
+### clear()
+Sessions.clear removes all values from the session.
+
+* _**InternalError**: Thrown when no application has been found in application scope._
+
+<br>
+
+**Example:**
+
+```javascript
+Sessions.clear();
+```
+
+<br>
+
+### getAll()
+Sessions.getAll returns the entire session object.
+
+* _**InternalError**: Thrown when no application has been found in application scope._
+
+<br>
+
+**Example:**
+
+```javascript
+var session = Sessions.getAll();
+```
+
+<br>
 
 ## Examples
 ### Functions implementation
@@ -90,5 +122,5 @@ console.log(Sessions.get("key"); //prints: value
 Sessions.delete("key");
 ```
 
-<br />
+<br>
 

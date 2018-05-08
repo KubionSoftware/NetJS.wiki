@@ -1,91 +1,312 @@
 # IO
-IO class contains methods for file manipulation.
+IO class contains methods for file and directory manipulation.
 
-_IO can execute read, write and delete actions on a file._
 
-<br />
 
 ## Index
-**Functions:**
-* [write(file, content)](#writefile-content)
-* [read(file)](#readfile)
-* [delete(file)](#deletefile)
 
-**[Examples](#examples)**
+**functions**:
+* [writeText(file,content)](#writetextfilecontent)
+* [writeBytes(file,content)](#writebytesfilecontent)
+* [readText(file)](#readtextfile)
+* [readBytes(file)](#readbytesfile)
+* [deleteFile(file)](#deletefilefile)
+* [copyFile(source,destination)](#copyfilesourcedestination)
+* [moveFile(source,destination)](#movefilesourcedestination)
+* [moveDirectory(source,destination)](#movedirectorysourcedestination)
+* [getFiles(directory)](#getfilesdirectory)
+* [getDirectories(directory)](#getdirectoriesdirectory)
+* [fileExists(file)](#fileexistsfile)
+* [directoryExists(directory)](#directoryexistsdirectory)
+* [createDirectory(directory)](#createdirectorydirectory)
+* [deleteDirectory(directory)](#deletedirectorydirectory)
 
-<br />
+[**examples**](#examples)<br>
+
+
 
 ## Functions
-### write(file, content)
-Writes content into a file.
+### writeText(file,content)
+Writes text into a file.
+
 
 Variable | Description
- ------------------------- | -------------------------
+------------------------- | ------------------------
+file | A filename (string)
+content | The text to be written (string)
+
+
+<br>
+
+**Example:**
+
+```javascript
+IO.writeText("data.json", "Hello World!");
+```
+
+<br>
+
+### writeBytes(file,content)
+Writes bytes into a file.
+
+
+Variable | Description
+------------------------- | ------------------------
 file | A filename
-content | The content to be written
+content | The bytes to be written (Uint8Array)
 
-**Exceptions:**
-* _**InternalError**: Thrown when no application can be found in the application scope._
 
-<br />
+<br>
 
 **Example:**
+
 ```javascript
-IO.write("data.json", { name: "Hello World!");
+IO.writeBytes("image.png", bytes);
 ```
 
-<br />
+<br>
 
-### read(file)
-Reads and returns content of a file.
+### readText(file)
+Reads and returns text content of a file.
+
 
 Variable | Description
- ------------------------- | -------------------------
-file | A filename to read from 
+------------------------- | ------------------------
+file | A filename to read from (string)
 
-**Returns:**
-The content of the file.
 
-**Exceptions:**
-* _**InternalError**: Thrown when no application can be found in the application scope._
-
-<br />
+<br>
 
 **Example:**
+
 ```javascript
-var content = IO.read("data.json");
+var text = IO.readText("data.json");
 ```
 
-<br />
+<br>
 
-### delete(file)
+### readBytes(file)
+Reads and returns binary content of a file.
+
+
+Variable | Description
+------------------------- | ------------------------
+file | A filename to read from (string)
+
+
+<br>
+
+**Example:**
+
+```javascript
+var bytes = IO.readBytes("image.png");
+```
+
+<br>
+
+### deleteFile(file)
 Deletes a file.
 
+
 Variable | Description
- ------------------------- | -------------------------
+------------------------- | ------------------------
 file | A filename to delete
 
-**Exceptions:**
-* _**InternalError**: Thrown when no application can be found in the application scope._
 
-<br />
+<br>
 
 **Example:**
+
 ```javascript
-IO.delete("data.json");
+IO.deleteFile("data.json");
 ```
 
-<br />
+<br>
+
+### copyFile(source,destination)
+Copies a file.
+
+
+Variable | Description
+------------------------- | ------------------------
+source | The file to copy
+destination | The file to copy to
+
+
+<br>
+
+**Example:**
+
+```javascript
+IO.copyFile("a.txt", "b.txt");
+```
+
+<br>
+
+### moveFile(source,destination)
+Moves/renames a file.
+
+
+Variable | Description
+------------------------- | ------------------------
+source | The source location
+destination | The destination
+
+
+<br>
+
+**Example:**
+
+```javascript
+IO.moveFile("a.txt", "files/b.txt");
+```
+
+<br>
+
+### moveDirectory(source,destination)
+Moves/renames a directory.
+
+
+Variable | Description
+------------------------- | ------------------------
+source | The source location
+destination | The destination
+
+
+<br>
+
+**Example:**
+
+```javascript
+IO.moveDirectory("files", "documents/files");
+```
+
+<br>
+
+### getFiles(directory)
+Get all files in a directory.
+
+
+Variable | Description
+------------------------- | ------------------------
+directory | The directory path
+
+
+<br>
+
+**Example:**
+
+```javascript
+var files = IO.getFiles("documents");
+```
+
+<br>
+
+### getDirectories(directory)
+Get all directories in a directory.
+
+
+Variable | Description
+------------------------- | ------------------------
+directory | The directory path
+
+
+<br>
+
+**Example:**
+
+```javascript
+var directories = IO.getDirectories("documents");
+```
+
+<br>
+
+### fileExists(file)
+Checks if the file exists.
+
+
+Variable | Description
+------------------------- | ------------------------
+file | The file path
+
+
+<br>
+
+**Example:**
+
+```javascript
+var exists = IO.fileExists("name.txt");
+```
+
+<br>
+
+### directoryExists(directory)
+Checks if the directory exists.
+
+
+Variable | Description
+------------------------- | ------------------------
+directory | The directory path
+
+
+<br>
+
+**Example:**
+
+```javascript
+var exists = IO.directoryExists("documents");
+```
+
+<br>
+
+### createDirectory(directory)
+Creates a new directory.
+
+
+Variable | Description
+------------------------- | ------------------------
+directory | The directory path
+
+
+<br>
+
+**Example:**
+
+```javascript
+IO.createDirectory("documents");
+```
+
+<br>
+
+### deleteDirectory(directory)
+Deletes a directory.
+
+
+Variable | Description
+------------------------- | ------------------------
+directory | The directory path
+
+
+<br>
+
+**Example:**
+
+```javascript
+IO.deleteDirectory("documents");
+```
+
+<br>
 
 ## Examples
+
 IO can read, write and delete a file:
 
 ```javascript
 var file = "example.txt";
 IO.write(file, "Hello World!");
 console.log(IO.read(file); //prints: Hello World!
-IO.delete(file);
+IO.deleteFile(file);
 ```
 
-<br />
+<br>
 

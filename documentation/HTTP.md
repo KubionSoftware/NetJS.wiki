@@ -1,81 +1,44 @@
 # HTTP
-HTTP class handles HTTP methods for clients.
+Sends HTTP requests.
 
-_This class can create GET, POST and custom requests._
 
-<br />
 
 ## Index
-**Functions:**
-* [get(url)](#geturl)
-* [post(url, body)](#posturl-body)
-* [execute(connectionName, query)](#executeconnectionname-query)
+
+**functions**:
+* [execute(connectionName,query,options)](#executeconnectionnamequeryoptions)
 
 
-<br />
+
 
 ## Functions
-### get(url)
-Executes a GET method and returns the response.
+### execute(connectionName,query,options)
+Executes a HTTP request.
+
 
 Variable | Description
- ------------------------- | -------------------------
-url | the url to fire the GET method at
-
-**Returns:**
-a string with a response.
-
-
-<br />
-
-**Example:**
-```javascript
-var response = HTTP.get("https://google.com");
-```
-
-<br />
-
-### post(url, body)
-Executes a POST method and returns the response.
-
-Variable | Description
- ------------------------- | -------------------------
-url | The url to fire the POST method at
-body | A body to attach to the POST method
-
-**Returns:**
-a string with a response.
-
-
-<br />
-
-**Example:**
-```javascript
-HTTP.post("https://google.com", {name: "newUser"}.ToString());
-```
-
-<br />
-
-### execute(connectionName, query)
-Executes a GET method with a query.
-
-Variable | Description
- ------------------------- | -------------------------
-connectionName | A connection known in the application connections
+------------------------- | ------------------------
+connectionName | A connection from the connections.json
 query | The query to attach to the url
+options | Optional settings: method (string), content (string), cookies (object), headers (object)
 
-**Returns:**
-Returns the response, as a json object if possible.
+* _**Error**: Thrown if the request failed_
 
-**Exceptions:**
-* _**InternalError**: Thrown if application not found in application scope._
-
-<br />
+<br>
 
 **Example:**
+
 ```javascript
-HTTP.execute("google search", "q=hello+world");
+var result = HTTP.execute("REST", "articles", {
+method: "POST",
+content: JSON.stringify(article),
+cookies: {
+UserID: "23433"
+},
+headers: {
+ApplicationID: "NetJS"
+}
+});
 ```
 
-<br />
-
+<br>
