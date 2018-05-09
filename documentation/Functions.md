@@ -30,9 +30,13 @@ file | The file to include
 variables | An object with variables to setup the file before execution
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 include("renderLayout.js", {loggedIn: true});
@@ -51,10 +55,16 @@ Variable | Description
 file | The file to load
 variables | An object with variables to setup the file before execution
 
+**Returns:**
+Returns the output of the template.
+
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var output = load("renderLayout.js", {loggedIn: true});
@@ -71,9 +81,13 @@ Variable | Description
 value | The string to write
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 out(JSON.stringify(data));
@@ -90,9 +104,13 @@ Variable | Description
 value | The string to write
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 outLine(JSON.stringify(data));
@@ -111,9 +129,13 @@ Variable | Description
 file | The file to import
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 import("date");
@@ -131,9 +153,13 @@ Variable | Description
 url | A url to redirect to
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 redirect("https://google.com/search?q=hello+world");
@@ -150,24 +176,18 @@ Variable | Description
 function | The function to execute
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 unsafe(function(){
-while(true){}
+    while(true){}
 });
-```
-
-<br>
-
-<br>
-
-**Example:**
-
-```javascript
-redirect("https://google.com/search?q=hello+world");
 ```
 
 <br>

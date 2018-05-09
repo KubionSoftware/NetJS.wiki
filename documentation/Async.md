@@ -25,15 +25,19 @@ function2 | A function to execute
 functionN | A function to execute
 
 
+
+
 <br>
+
 
 **Example:**
 
+
 ```javascript
 Async.waitAll(
-() => SQL.execute("query1"),
-() => SQL.execute("query2"),
-() => IO.writeText("big file")
+    () => SQL.execute("query1"),
+    () => SQL.execute("query2"),
+    () => IO.writeText("big file")
 );
 ```
 
@@ -50,15 +54,19 @@ function2 | A function to execute
 functionN | A function to execute
 
 
+
+
 <br>
+
 
 **Example:**
 
+
 ```javascript
 Async.waitAny(
-() => task1(),
-() => task2(),
-() => task3()
+    () => task1(),
+    () => task2(),
+    () => task3()
 );
 ```
 
@@ -75,15 +83,19 @@ function2 | A function to execute
 functionN | A function to execute
 
 
+
+
 <br>
+
 
 **Example:**
 
+
 ```javascript
 Async.run(
-() => SQL.execute("query1"),
-() => SQL.execute("query2"),
-() => IO.writeText("big file")
+    () => SQL.execute("query1"),
+    () => SQL.execute("query2"),
+    () => IO.writeText("big file")
 );
 ```
 

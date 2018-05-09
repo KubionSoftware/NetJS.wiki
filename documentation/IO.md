@@ -36,9 +36,13 @@ file | A filename (string)
 content | The text to be written (string)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 IO.writeText("data.json", "Hello World!");
@@ -56,9 +60,13 @@ file | A filename
 content | The bytes to be written (Uint8Array)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 IO.writeBytes("image.png", bytes);
@@ -74,10 +82,16 @@ Variable | Description
 ------------------------- | ------------------------
 file | A filename to read from (string)
 
+**Returns:**
+The content of the file (string)
+
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var text = IO.readText("data.json");
@@ -93,10 +107,16 @@ Variable | Description
 ------------------------- | ------------------------
 file | A filename to read from (string)
 
+**Returns:**
+The binary content of the file (Uint8Array)
+
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var bytes = IO.readBytes("image.png");
@@ -113,9 +133,13 @@ Variable | Description
 file | A filename to delete
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 IO.deleteFile("data.json");
@@ -133,9 +157,13 @@ source | The file to copy
 destination | The file to copy to
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 IO.copyFile("a.txt", "b.txt");
@@ -153,9 +181,13 @@ source | The source location
 destination | The destination
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 IO.moveFile("a.txt", "files/b.txt");
@@ -173,9 +205,13 @@ source | The source location
 destination | The destination
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 IO.moveDirectory("files", "documents/files");
@@ -192,9 +228,13 @@ Variable | Description
 directory | The directory path
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var files = IO.getFiles("documents");
@@ -211,9 +251,13 @@ Variable | Description
 directory | The directory path
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var directories = IO.getDirectories("documents");
@@ -230,9 +274,13 @@ Variable | Description
 file | The file path
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var exists = IO.fileExists("name.txt");
@@ -249,9 +297,13 @@ Variable | Description
 directory | The directory path
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var exists = IO.directoryExists("documents");
@@ -268,9 +320,13 @@ Variable | Description
 directory | The directory path
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 IO.createDirectory("documents");
@@ -287,9 +343,13 @@ Variable | Description
 directory | The directory path
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 IO.deleteDirectory("documents");
@@ -307,6 +367,7 @@ IO.write(file, "Hello World!");
 console.log(IO.read(file); //prints: Hello World!
 IO.deleteFile(file);
 ```
+
 
 <br>
 

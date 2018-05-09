@@ -21,10 +21,16 @@ Variable | Description
 ------------------------- | ------------------------
 base64 | The string to decode
 
+**Returns:**
+Returns the decoded string.
+
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var decoded = Base64.decode("TWFuIGlzIGRpc3Rpbmd1aXNoZWQ=");
@@ -40,10 +46,16 @@ Variable | Description
 ------------------------- | ------------------------
 s | The string to encode
 
+**Returns:**
+Returns the encoded string.
+
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var encoded = Base64.encode("Man is distinguished");

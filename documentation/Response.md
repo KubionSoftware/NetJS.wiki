@@ -31,15 +31,19 @@ value | The value to set (string)
 options | Options: expires (date), path (string) and httpOnly (boolean)
 
 
+
+
 <br>
+
 
 **Example:**
 
+
 ```javascript
 Response.setCookie("SSID", "AE3oaD8COGojttJue", {
-expires: new Date(),
-path: "localhost/example",
-httpOnly: false
+    expires: new Date(),
+    path: "localhost/example",
+    httpOnly: false
 });
 ```
 
@@ -54,9 +58,13 @@ Variable | Description
 name | The name of the cookie (string)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Response.removeCookie("SSID")
@@ -74,9 +82,13 @@ name | The name of the header (string)
 value | The value to set (string)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Response.setHeader("Content-Type", "application/json");
@@ -93,9 +105,13 @@ Variable | Description
 name | The name of the header (string)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Response.removeHeader("ApplicationID")
@@ -112,9 +128,13 @@ Variable | Description
 bytes | The bytes to send (Uint8Array)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Request.sendBytes(bytes);
@@ -131,9 +151,13 @@ Variable | Description
 name | The name of the file (string)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Request.sendFile("image.png");
@@ -150,9 +174,13 @@ Variable | Description
 statusCode | The status code (number)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Response.setStatusCode(200);
@@ -169,9 +197,13 @@ Variable | Description
 statusDescription | The status description (number)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Response.setStatusDescription(200);
@@ -188,9 +220,13 @@ Variable | Description
 encoding | The web name (registered with IANA) of the encoding (string)
 
 
+
+
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Response.setEncoding("UTF-8");

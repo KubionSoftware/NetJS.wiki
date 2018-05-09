@@ -29,11 +29,18 @@ Variable | Description
 ------------------------- | ------------------------
 key | The key to get a value from
 
+**Returns:**
+Value linked to key.
+
+**Exceptions**:
 * _**InternalError**: Thrown when no application has been found in application scope._
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var value = Sessions.get("userID");
@@ -50,11 +57,16 @@ Variable | Description
 key | The key to set a value with
 value | The value to link to the key
 
+
+**Exceptions**:
 * _**InternalError**: Thrown when no application has been found in application scope._
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Session.set("userId", user.id);
@@ -70,11 +82,16 @@ Variable | Description
 ------------------------- | ------------------------
 key | The key to get a value from
 
+
+**Exceptions**:
 * _**InternalError**: Thrown when no application has been found in application scope._
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Sessions.remove("userId");
@@ -85,11 +102,16 @@ Sessions.remove("userId");
 ### clear()
 Sessions.clear removes all values from the session.
 
+
+**Exceptions**:
 * _**InternalError**: Thrown when no application has been found in application scope._
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Sessions.clear();
@@ -100,11 +122,18 @@ Sessions.clear();
 ### getAll()
 Sessions.getAll returns the entire session object.
 
+**Returns:**
+Object containing all keys and values.
+
+**Exceptions**:
 * _**InternalError**: Thrown when no application has been found in application scope._
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 var session = Sessions.getAll();
@@ -121,6 +150,7 @@ Sessions.set("key", "value");
 console.log(Sessions.get("key"); //prints: value
 Sessions.delete("key");
 ```
+
 
 <br>
 

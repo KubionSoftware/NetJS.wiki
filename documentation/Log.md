@@ -20,11 +20,16 @@ Variable | Description
 ------------------------- | ------------------------
 log | The log that needs to be written
 
+
+**Exceptions**:
 * _**InternalError**: Thrown when there is no application in the application scope._
+
 
 <br>
 
+
 **Example:**
+
 
 ```javascript
 Log.write("Hello world!");
