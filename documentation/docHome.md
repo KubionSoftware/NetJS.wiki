@@ -114,6 +114,7 @@ _A Compatibility class for XDoc, to ensure possibility of usage of XDoc with Net
 * [[encode(s) | Base64#encodes]]
 
 <br>
+
 # Server
 
 ## [[Request | Request]]
