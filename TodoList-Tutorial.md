@@ -126,7 +126,7 @@ case "list/edit":
 
 ### List/switch
 
-List/switch uses the function [switchOrder](#changingtheorderofalist) which we defined above.
+List/switch uses the function [switchOrder](#changing-the-order-of-a-list) which we defined above.
 
 ```javascript
 case "list/switch":
