@@ -1,5 +1,6 @@
 [[Home | Home ]]  
 [[Getting started | Todolist-Tutorial]]  
+[[Debugging with Visual Studio Code | Debugging with Visual Studio Code]]
 [[Documentation | DocHome]]  
 &nbsp;&nbsp; **Core**  
 &nbsp;&nbsp;  [[Async | Async]]  
